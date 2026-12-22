@@ -4,6 +4,8 @@ Third-year mechanical engineering student at UC Irvine. I design lightweight str
 
 U.S. citizen · Class of 2028 · Irvine, CA
 
+**Portfolio:** [anthonyfabros.github.io](https://anthonyfabros.github.io)
+
 ### Working on now
 
 - **UCI Solar Car:** a carbon fiber sandwich body and its 2-part split mold (in design)
